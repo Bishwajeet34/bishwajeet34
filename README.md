@@ -1,6 +1,4 @@
-from pathlib import Path
 
-content = r'''<div align="center">
 
 # 👋 Hey, I'm Bishwajeet Dutta
 
@@ -95,10 +93,3 @@ content = r'''<div align="center">
 ### 🚀 Thanks for visiting my profile!
 
 </div>
-'''
-
-path = Path('/mnt/data/Bishwajeet_README.md')
-path.write_text(content, encoding='utf-8')
-
-print("README.md file created successfully.")
-print(path)
