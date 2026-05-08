@@ -1,4 +1,6 @@
-<div align="center">
+from pathlib import Path
+
+content = r'''<div align="center">
 
 # 👋 Hey, I'm Bishwajeet Dutta
 
@@ -41,6 +43,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -92,3 +95,10 @@
 ### 🚀 Thanks for visiting my profile!
 
 </div>
+'''
+
+path = Path('/mnt/data/Bishwajeet_README.md')
+path.write_text(content, encoding='utf-8')
+
+print("README.md file created successfully.")
+print(path)
