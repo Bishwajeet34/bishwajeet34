@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./assets/profile-banner.svg" width="100%" alt="Bishwajeet Dutta — Aspiring Data Scientist, MCA in Data Science and AI at Manipal University Jaipur" />
-  <p><a href="https://bishwajeet34.github.io/portfolio/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/bishwajeetdutta/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:bishwajeetdutta34@gmail.com">Email</a></p>
+  <p><a href="https://bishwajeet34.github.io/portfolio/"><strong>Portfolio</strong></a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/bishwajeetdutta/">LinkedIn</a> &nbsp; · &nbsp; <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bishwajeetdutta34%40gmail.com">Email</a></p>
 </div>
 
 ## Hi, I’m Bishwajeet
@@ -29,4 +29,4 @@ Choose a sample task, such as summarizing a PDF, and step through how an agent c
 - **Customer churn prediction** — Compare a classifier with a simple baseline and examine which customers the model misses.
 - **Sales analysis** — Use SQL to investigate changes in repeat purchases and explain the results in a Power BI dashboard.
 
-I’d love to hear from teams working on machine learning, document search or AI agents. [Get in touch](mailto:bishwajeetdutta34@gmail.com).
+I’d love to hear from teams working on machine learning, document search or AI agents. [Get in touch](https://mail.google.com/mail/?view=cm&fs=1&to=bishwajeetdutta34%40gmail.com).
